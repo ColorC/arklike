@@ -1,0 +1,18 @@
+{
+  "level": "portal-gate",
+  "squad": ["knight", "lancer", "bowman", "frost", "medic", "pyro"],
+  "seed": 1,
+  "deploys": [
+    { "tick": 0, "unit": "knight", "at": [4, 3], "dir": "right" },
+    { "tick": 30, "unit": "bowman", "at": [4, 2], "dir": "right" },
+    { "tick": 340, "unit": "lancer", "at": [3, 3], "dir": "right" },
+    { "tick": 640, "unit": "frost", "at": [5, 2], "dir": "right" },
+    { "tick": 920, "unit": "medic", "at": [3, 2], "dir": "right" },
+    { "tick": 1300, "unit": "pyro", "at": [4, 4], "dir": "right" },
+    { "tick": 2400, "unit": "bowman", "at": [4, 2], "dir": "right", "optional": true },
+    { "tick": 2600, "unit": "medic", "at": [3, 2], "dir": "right", "optional": true },
+    { "tick": 2700, "unit": "pyro", "at": [4, 4], "dir": "right", "optional": true },
+    { "tick": 2800, "unit": "lancer", "at": [3, 3], "dir": "right", "optional": true },
+    { "tick": 2900, "unit": "knight", "at": [4, 3], "dir": "right", "optional": true }
+  ]
+}

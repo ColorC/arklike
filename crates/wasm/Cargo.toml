@@ -1,0 +1,25 @@
+[package]
+name = "arklike-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "WebAssembly build of td_core with a 4-function C ABI and JSON command interface."
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "td_wasm"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+ak-rules = ["dep:ak_rules", "dep:dlmalloc"]
+arknights = ["ak-rules"]
+
+[dependencies]
+td_core = { package = "arklike-core", path = "../core" }
+ak_rules = { package = "arklike-arknights", path = "../../mods/arknights", default-features = false, optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+dlmalloc = { version = "=0.2.14", optional = true }

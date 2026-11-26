@@ -1,0 +1,97 @@
+[
+  {
+    "id": "gloomling",
+    "name": "Gloomling",
+    "glyph": "g",
+    "move": "ground",
+    "speed": 0.6,
+    "stats": { "hp": 650, "atk": 190, "def": 10, "res": 0 },
+    "attack_interval": 1.6,
+    "attack": { "kind": "physical" }
+  },
+  {
+    "id": "skitter",
+    "name": "Skitter",
+    "glyph": "s",
+    "move": "ground",
+    "speed": 1.1,
+    "stats": { "hp": 380, "atk": 110, "def": 0, "res": 0 },
+    "attack_interval": 1.2,
+    "attack": { "kind": "physical" }
+  },
+  {
+    "id": "brute",
+    "name": "Mudbrute",
+    "glyph": "R",
+    "move": "ground",
+    "speed": 0.4,
+    "leak_cost": 2,
+    "stats": { "hp": 2600, "atk": 330, "def": 70, "res": 0 },
+    "attack_interval": 2.0,
+    "attack": { "kind": "physical" },
+    "tags": ["heavy"]
+  },
+  {
+    "id": "thornshot",
+    "name": "Thornshot",
+    "glyph": "t",
+    "move": "ground",
+    "speed": 0.55,
+    "stats": { "hp": 700, "atk": 150, "def": 15, "res": 0 },
+    "attack_interval": 1.8,
+    "attack": { "kind": "physical", "radius": 2.4, "projectile_speed": 8, "stop_to_attack": true }
+  },
+  {
+    "id": "wisp",
+    "name": "Marsh Wisp",
+    "glyph": "w",
+    "move": "air",
+    "speed": 0.8,
+    "stats": { "hp": 420, "atk": 170, "def": 0, "res": 20 },
+    "attack_interval": 1.5,
+    "attack": { "kind": "physical", "radius": 1.3 },
+    "tags": ["flier"]
+  },
+  {
+    "id": "hexcaster",
+    "name": "Hexcaster",
+    "glyph": "h",
+    "move": "ground",
+    "speed": 0.5,
+    "stats": { "hp": 900, "atk": 190, "def": 0, "res": 30 },
+    "attack_interval": 2.0,
+    "attack": {
+      "kind": "magical",
+      "radius": 2.8,
+      "projectile_speed": 6,
+      "stop_to_attack": true,
+      "on_hit": [{ "do": "buff", "id": "weakened", "to": "target" }]
+    }
+  },
+  {
+    "id": "bulwark",
+    "name": "Bulwark Golem",
+    "glyph": "W",
+    "move": "ground",
+    "speed": 0.45,
+    "leak_cost": 2,
+    "stats": { "hp": 1800, "atk": 260, "def": 150, "res": 20 },
+    "attack_interval": 1.8,
+    "attack": { "kind": "physical" },
+    "skills": ["shield_wall"],
+    "tags": ["heavy"]
+  },
+  {
+    "id": "hollow_king",
+    "name": "The Hollow King",
+    "glyph": "H",
+    "move": "ground",
+    "speed": 0.3,
+    "leak_cost": 5,
+    "stats": { "hp": 9000, "atk": 400, "def": 80, "res": 25 },
+    "attack_interval": 2.2,
+    "attack": { "kind": "physical" },
+    "skills": ["ground_slam", "call_minions", "unleash"],
+    "tags": ["boss", "heavy"]
+  }
+]

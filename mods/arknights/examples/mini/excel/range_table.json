@@ -1,0 +1,44 @@
+{
+  "rng_melee_1": {
+    "id": "rng_melee_1",
+    "direction": 1,
+    "grids": [
+      { "row": 0, "col": 0 }
+    ]
+  },
+  "rng_melee_2": {
+    "id": "rng_melee_2",
+    "direction": 1,
+    "grids": [
+      { "row": 0, "col": 0 },
+      { "row": 0, "col": 1 }
+    ]
+  },
+  "rng_sniper_3x3": {
+    "id": "rng_sniper_3x3",
+    "direction": 1,
+    "grids": [
+      { "row": -1, "col": 0 }, { "row": -1, "col": 1 }, { "row": -1, "col": 2 }, { "row": -1, "col": 3 },
+      { "row": 0, "col": 0 },  { "row": 0, "col": 1 },  { "row": 0, "col": 2 },  { "row": 0, "col": 3 },
+      { "row": 1, "col": 0 },  { "row": 1, "col": 1 },  { "row": 1, "col": 2 },  { "row": 1, "col": 3 }
+    ]
+  },
+  "rng_caster_3x2": {
+    "id": "rng_caster_3x2",
+    "direction": 1,
+    "grids": [
+      { "row": -1, "col": 0 }, { "row": -1, "col": 1 }, { "row": -1, "col": 2 },
+      { "row": 0, "col": 0 },  { "row": 0, "col": 1 },  { "row": 0, "col": 2 }, { "row": 0, "col": 3 },
+      { "row": 1, "col": 0 },  { "row": 1, "col": 1 },  { "row": 1, "col": 2 }
+    ]
+  },
+  "rng_medic_3x2": {
+    "id": "rng_medic_3x2",
+    "direction": 1,
+    "grids": [
+      { "row": -1, "col": 0 }, { "row": -1, "col": 1 }, { "row": -1, "col": 2 },
+      { "row": 0, "col": 0 },  { "row": 0, "col": 1 },  { "row": 0, "col": 2 },  { "row": 0, "col": 3 },
+      { "row": 1, "col": 0 },  { "row": 1, "col": 1 },  { "row": 1, "col": 2 }
+    ]
+  }
+}

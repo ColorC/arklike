@@ -1,0 +1,1 @@
+{"sensi_s_2[recover_magic]":{"character_keys":["char_4141_marcil"],"operation":"CheckTargetRootTile(BUFF_OWNER) -> ModifySp(BUFF_OWNER, magic_sp)"}}

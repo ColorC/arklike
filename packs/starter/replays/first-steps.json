@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "pack": "starter",
+  "level": "first-steps",
+  "squad": [
+    "knight",
+    "bowman",
+    "medic"
+  ],
+  "seed": 1,
+  "commands": [
+    {
+      "tick": 0,
+      "cmd": "deploy",
+      "unit": "knight",
+      "at": [
+        3,
+        1
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 180,
+      "cmd": "deploy",
+      "unit": "bowman",
+      "at": [
+        4,
+        0
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 240,
+      "cmd": "skill",
+      "at": [
+        3,
+        1
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 540,
+      "cmd": "skill",
+      "at": [
+        4,
+        0
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 760,
+      "cmd": "deploy",
+      "unit": "medic",
+      "at": [
+        3,
+        2
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 900,
+      "cmd": "skill",
+      "at": [
+        3,
+        1
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1060,
+      "cmd": "skill",
+      "at": [
+        3,
+        2
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1495,
+      "cmd": "skill",
+      "at": [
+        4,
+        0
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1560,
+      "cmd": "skill",
+      "at": [
+        3,
+        1
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1660,
+      "cmd": "skill",
+      "at": [
+        3,
+        2
+      ],
+      "slot": 0
+    }
+  ],
+  "result": {
+    "outcome": "won",
+    "ticks": 1878,
+    "lives": 3,
+    "event_count": 199,
+    "event_hash": "f358bf509d095cd4"
+  }
+}

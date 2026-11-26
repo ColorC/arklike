@@ -1,0 +1,13 @@
+{
+  "level": "mud-flats",
+  "squad": ["knight", "sapper", "bowman", "pyro", "frost", "medic"],
+  "seed": 1,
+  "deploys": [
+    { "tick": 0, "unit": "knight", "at": [9, 1], "dir": "right" },
+    { "tick": 40, "unit": "bowman", "at": [8, 2], "dir": "right" },
+    { "tick": 400, "unit": "pyro", "at": [7, 2], "dir": "right" },
+    { "tick": 700, "unit": "frost", "at": [9, 2], "dir": "right" },
+    { "tick": 960, "unit": "medic", "at": [6, 2], "dir": "right" },
+    { "tick": 1200, "unit": "sapper", "at": [9, 3], "dir": "left" }
+  ]
+}

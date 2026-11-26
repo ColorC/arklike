@@ -1,0 +1,97 @@
+{
+  "schema": "ak_rules.mini-replay.v1",
+  "level": "mini_citadel",
+  "seed": 1,
+  "squad": [
+    "unit_iron_bastion",
+    "unit_blade_striker",
+    "unit_sky_archer",
+    "unit_prism_caster",
+    "unit_lantern_medic"
+  ],
+  "commands": [
+    {
+      "tick": 0,
+      "op": "deploy",
+      "card": "unit_iron_bastion",
+      "col": 5,
+      "row": 2,
+      "dir": "LEFT"
+    },
+    {
+      "tick": 6,
+      "op": "deploy",
+      "card": "unit_sky_archer",
+      "col": 5,
+      "row": 3,
+      "dir": "LEFT"
+    },
+    {
+      "tick": 306,
+      "op": "skill",
+      "card": "unit_iron_bastion",
+      "uid": 0
+    },
+    {
+      "tick": 426,
+      "op": "deploy",
+      "card": "unit_lantern_medic",
+      "col": 6,
+      "row": 3,
+      "dir": "LEFT"
+    },
+    {
+      "tick": 552,
+      "op": "skill",
+      "card": "unit_lantern_medic",
+      "uid": 8
+    },
+    {
+      "tick": 996,
+      "op": "deploy",
+      "card": "unit_prism_caster",
+      "col": 6,
+      "row": 1,
+      "dir": "LEFT"
+    },
+    {
+      "tick": 1422,
+      "op": "skill",
+      "card": "unit_prism_caster",
+      "uid": 14
+    },
+    {
+      "tick": 1446,
+      "op": "deploy",
+      "card": "unit_blade_striker",
+      "col": 4,
+      "row": 2,
+      "dir": "LEFT"
+    },
+    {
+      "tick": 1452,
+      "op": "skill",
+      "card": "unit_iron_bastion",
+      "uid": 0
+    },
+    {
+      "tick": 1608,
+      "op": "skill",
+      "card": "unit_lantern_medic",
+      "uid": 8
+    },
+    {
+      "tick": 1752,
+      "op": "skill",
+      "card": "unit_blade_striker",
+      "uid": 16
+    }
+  ],
+  "outcome": "win",
+  "ticks": 2345,
+  "life_point": 3,
+  "killed": 17,
+  "escaped": 0,
+  "refused_mechanisms": 0,
+  "event_sha256": "8ed620b4e6dde1c594b2497cf2dd3e12d35a567543cc7250ff8dd8f06782b1d3"
+}

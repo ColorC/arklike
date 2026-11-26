@@ -1,0 +1,116 @@
+{
+  "id": "hollow-throne",
+  "name": "The Hollow Throne",
+  "description": "Enemies pick one of two branches at random and rejoin before the throne. The Hollow King summons minions and enrages at half health.",
+  "map": {
+    "legend": {
+      "#": "wall",
+      "^": "platform",
+      "+": "shrine",
+      ".": "road",
+      "*": "ember",
+      "S": "spawn",
+      "G": "goal"
+    },
+    "rows": [
+      "^^^^^^^^^^^^^^^",
+      "^^^.........^^^",
+      "^^^.^^^^^^^.^^^",
+      "^^^.^+^^^+^.^^^",
+      "S...^^^^^^^..*G",
+      "^^^.^+^^^+^.^^^",
+      "^^^.^^^^^^^.^^^",
+      "^^^.........^^^",
+      "^^^^^^^^^^^^^^^"
+    ]
+  },
+  "routes": {
+    "north": {
+      "move": "ground",
+      "points": [{ "at": [0, 4] }, { "at": [3, 1] }, { "at": [11, 1] }, { "at": [11, 4] }, { "at": [14, 4] }]
+    },
+    "south": {
+      "move": "ground",
+      "points": [{ "at": [0, 4] }, { "at": [3, 7] }, { "at": [11, 7] }, { "at": [11, 4] }, { "at": [14, 4] }]
+    },
+    "sky": { "move": "air", "points": [{ "at": [0, 4] }, { "at": [14, 4] }] }
+  },
+  "waves": [
+    {
+      "delay": 3,
+      "fragments": [
+        {
+          "actions": [
+            {
+              "count": 6,
+              "interval": 3.5,
+              "choose": [
+                { "enemy": "gloomling", "route": "north", "weight": 1 },
+                { "enemy": "gloomling", "route": "south", "weight": 1 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 30,
+      "fragments": [
+        {
+          "actions": [
+            {
+              "count": 6,
+              "interval": 3,
+              "choose": [
+                { "enemy": "skitter", "route": "north", "weight": 1 },
+                { "enemy": "skitter", "route": "south", "weight": 1 },
+                { "enemy": "thornshot", "route": "north", "weight": 1 },
+                { "enemy": "thornshot", "route": "south", "weight": 1 }
+              ]
+            },
+            { "delay": 10, "enemy": "wisp", "route": "sky", "count": 4, "interval": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 32,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "bulwark", "route": "north", "count": 1 },
+            { "enemy": "bulwark", "route": "south", "count": 1, "delay": 1 },
+            { "delay": 6, "enemy": "hexcaster", "route": "north", "count": 2, "interval": 6 },
+            { "delay": 8, "enemy": "hexcaster", "route": "south", "count": 2, "interval": 6 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 40,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "hollow_king", "route": "north", "count": 1 },
+            {
+              "delay": 6,
+              "count": 4,
+              "interval": 5,
+              "choose": [
+                { "enemy": "brute", "route": "north", "weight": 1 },
+                { "enemy": "brute", "route": "south", "weight": 1 }
+              ],
+              "condition": { "leaked_at_most": 2 }
+            },
+            { "delay": 12, "enemy": "wisp", "route": "sky", "count": 6, "interval": 2.5 }
+          ]
+        }
+      ]
+    }
+  ],
+  "start_cost": 24,
+  "max_cost": 99,
+  "cost_regen": 1.4,
+  "life_points": 5,
+  "suggested_squad": ["knight", "blade", "lancer", "bowman", "pyro", "frost", "medic", "courier"]
+}

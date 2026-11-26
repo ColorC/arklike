@@ -1,0 +1,106 @@
+{
+  "options": {
+    "characterLimit": 6,
+    "maxLifePoint": 3,
+    "initialCost": 24,
+    "maxCost": 99,
+    "costIncreaseTime": 1.0,
+    "moveMultiplier": 0.5,
+    "steeringEnabled": true,
+    "maxPlayTime": -1.0
+  },
+  "randomSeed": 42,
+  "mapData": {
+    "map": [
+      [4, 4, 4, 4, 0, 4, 4, 4, 4],
+      [4, 3, 3, 3, 2, 3, 3, 3, 4],
+      [0, 2, 2, 2, 2, 2, 2, 2, 1],
+      [4, 3, 3, 3, 2, 3, 3, 3, 4],
+      [4, 4, 4, 4, 4, 4, 4, 4, 4]
+    ],
+    "tiles": [
+      { "tileKey": "tile_start",     "heightType": 0, "buildableType": 0, "passableMask": 3, "advancedBuildableMask": 1 },
+      { "tileKey": "tile_end",       "heightType": 0, "buildableType": 0, "passableMask": 3, "advancedBuildableMask": 1 },
+      { "tileKey": "tile_road",      "heightType": 0, "buildableType": 1, "passableMask": 3, "advancedBuildableMask": 1 },
+      { "tileKey": "tile_wall",      "heightType": 1, "buildableType": 2, "passableMask": 2, "advancedBuildableMask": 1 },
+      { "tileKey": "tile_forbidden", "heightType": 1, "buildableType": 0, "passableMask": 2, "advancedBuildableMask": 1 }
+    ],
+    "blockEdges": []
+  },
+  "routes": [
+    {
+      "motionMode": 0,
+      "startPosition": { "row": 2, "col": 0 },
+      "endPosition": { "row": 2, "col": 8 },
+      "spawnOffset": { "x": 0.0, "y": 0.0 },
+      "spawnRandomRange": { "x": 0.0, "y": 0.0 },
+      "allowDiagonalMove": false,
+      "visitEveryTileCenter": false,
+      "visitEveryNodeCenter": false,
+      "visitEveryCheckPoint": false,
+      "checkpoints": []
+    },
+    {
+      "motionMode": 1,
+      "startPosition": { "row": 4, "col": 4 },
+      "endPosition": { "row": 2, "col": 8 },
+      "spawnOffset": { "x": 0.0, "y": 0.0 },
+      "spawnRandomRange": { "x": 0.0, "y": 0.0 },
+      "allowDiagonalMove": true,
+      "visitEveryTileCenter": false,
+      "visitEveryNodeCenter": false,
+      "visitEveryCheckPoint": false,
+      "checkpoints": [
+        { "type": 0, "position": { "row": 2, "col": 4 }, "time": 0.0, "reachOffset": { "x": 0.0, "y": 0.0 }, "reachDistance": 0.0 }
+      ]
+    }
+  ],
+  "enemyDbRefs": [
+    { "useDb": true, "id": "foe_sprinter", "level": 0, "overwrittenData": {} },
+    { "useDb": true, "id": "foe_ironback", "level": 0, "overwrittenData": {} },
+    { "useDb": true, "id": "foe_hornet", "level": 0, "overwrittenData": {} },
+    { "useDb": true, "id": "foe_citadel_warden", "level": 0, "overwrittenData": {} }
+  ],
+  "waves": [
+    {
+      "preDelay": 2.0,
+      "postDelay": 1.0,
+      "maxTimeWaitingForNextWave": -1.0,
+      "fragments": [
+        {
+          "preDelay": 0.0,
+          "actions": [
+            { "actionType": 0, "key": "foe_sprinter", "count": 4, "preDelay": 0.5, "interval": 3.0, "routeIndex": 0, "managedByScheduler": true }
+          ]
+        },
+        {
+          "preDelay": 5.0,
+          "actions": [
+            { "actionType": 0, "key": "foe_ironback", "count": 2, "preDelay": 0.0, "interval": 4.5, "routeIndex": 0, "managedByScheduler": true },
+            { "actionType": 0, "key": "foe_hornet",   "count": 3, "preDelay": 1.5, "interval": 3.5, "routeIndex": 1, "managedByScheduler": true }
+          ]
+        }
+      ]
+    },
+    {
+      "preDelay": 3.0,
+      "postDelay": 1.0,
+      "maxTimeWaitingForNextWave": -1.0,
+      "fragments": [
+        {
+          "preDelay": 0.0,
+          "actions": [
+            { "actionType": 0, "key": "foe_citadel_warden", "count": 1, "preDelay": 0.5, "interval": 1.0, "routeIndex": 0, "managedByScheduler": true },
+            { "actionType": 0, "key": "foe_sprinter",       "count": 3, "preDelay": 2.5, "interval": 3.0, "routeIndex": 0, "managedByScheduler": true },
+            { "actionType": 0, "key": "foe_hornet",         "count": 2, "preDelay": 4.0, "interval": 4.0, "routeIndex": 1, "managedByScheduler": true }
+          ]
+        }
+      ]
+    }
+  ],
+  "runes": [],
+  "globalBuffs": [],
+  "predefines": { "characterInsts": [], "tokenInsts": [], "tokenCards": [] },
+  "branches": {},
+  "extraRoutes": []
+}

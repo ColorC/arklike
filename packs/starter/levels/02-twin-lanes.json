@@ -1,0 +1,81 @@
+{
+  "id": "twin-lanes",
+  "name": "Twin Lanes",
+  "description": "Two lanes merge into one road. Hold the junction, expect fliers and archers.",
+  "map": {
+    "legend": { "#": "wall", "^": "platform", ".": "road", "S": "spawn", "G": "goal" },
+    "rows": [
+      "^^^^^^^^^^^^",
+      "S.......^^^^",
+      "^^^^^^^.^^^^",
+      "#####^^....G",
+      "^^^^^^^.^^^^",
+      "S.......^^^^",
+      "^^^^^^^^^^^^"
+    ]
+  },
+  "routes": {
+    "north": {
+      "move": "ground",
+      "points": [{ "at": [0, 1] }, { "at": [7, 1] }, { "at": [7, 3] }, { "at": [11, 3] }]
+    },
+    "south": {
+      "move": "ground",
+      "points": [{ "at": [0, 5] }, { "at": [7, 5] }, { "at": [7, 3] }, { "at": [11, 3] }]
+    },
+    "sky": { "move": "air", "points": [{ "at": [0, 3] }, { "at": [11, 3] }] }
+  },
+  "waves": [
+    {
+      "delay": 3,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "gloomling", "route": "north", "count": 3, "interval": 5 },
+            { "delay": 2.5, "enemy": "gloomling", "route": "south", "count": 3, "interval": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 24,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "thornshot", "route": "north", "count": 2, "interval": 6 },
+            { "delay": 3, "enemy": "skitter", "route": "south", "count": 4, "interval": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 24,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "wisp", "route": "sky", "count": 4, "interval": 3 },
+            { "delay": 2, "enemy": "gloomling", "route": "north", "count": 3, "interval": 4 },
+            { "delay": 4, "enemy": "gloomling", "route": "south", "count": 3, "interval": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 26,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "brute", "route": "north", "count": 1 },
+            { "delay": 6, "enemy": "thornshot", "route": "south", "count": 2, "interval": 5 },
+            { "delay": 10, "enemy": "wisp", "route": "sky", "count": 3, "interval": 3 }
+          ]
+        }
+      ]
+    }
+  ],
+  "start_cost": 18,
+  "max_cost": 99,
+  "cost_regen": 1.2,
+  "life_points": 4,
+  "suggested_squad": ["knight", "blade", "bowman", "medic", "pyro"]
+}

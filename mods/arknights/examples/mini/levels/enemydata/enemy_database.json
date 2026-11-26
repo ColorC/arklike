@@ -1,0 +1,120 @@
+{
+  "enemies": [
+    {
+      "key": "foe_sprinter",
+      "value": [
+        {
+          "level": 0,
+          "enemyData": {
+            "name": { "m_defined": true, "m_value": "Ash Runner" },
+            "prefabKey": { "m_defined": true, "m_value": "foe_sprinter" },
+            "levelType": { "m_defined": true, "m_value": 0 },
+            "applyWay": { "m_defined": true, "m_value": 1 },
+            "motion": { "m_defined": true, "m_value": 0 },
+            "rangeRadius": { "m_defined": true, "m_value": 0.0 },
+            "lifePointReduce": { "m_defined": true, "m_value": 1 },
+            "attributes": {
+              "maxHp": { "m_defined": true, "m_value": 1350 },
+              "atk": { "m_defined": true, "m_value": 185 },
+              "def": { "m_defined": true, "m_value": 60 },
+              "magicResistance": { "m_defined": true, "m_value": 0.0 },
+              "moveSpeed": { "m_defined": true, "m_value": 1.15 },
+              "attackSpeed": { "m_defined": true, "m_value": 100.0 },
+              "baseAttackTime": { "m_defined": true, "m_value": 1.4 },
+              "blockCnt": { "m_defined": true, "m_value": 1 },
+              "massLevel": { "m_defined": true, "m_value": 0 },
+              "hpRecoveryPerSec": { "m_defined": true, "m_value": 0.0 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "foe_ironback",
+      "value": [
+        {
+          "level": 0,
+          "enemyData": {
+            "name": { "m_defined": true, "m_value": "Shieldbearer" },
+            "prefabKey": { "m_defined": true, "m_value": "foe_ironback" },
+            "levelType": { "m_defined": true, "m_value": 1 },
+            "applyWay": { "m_defined": true, "m_value": 1 },
+            "motion": { "m_defined": true, "m_value": 0 },
+            "rangeRadius": { "m_defined": true, "m_value": 0.0 },
+            "lifePointReduce": { "m_defined": true, "m_value": 1 },
+            "attributes": {
+              "maxHp": { "m_defined": true, "m_value": 3100 },
+              "atk": { "m_defined": true, "m_value": 310 },
+              "def": { "m_defined": true, "m_value": 440 },
+              "magicResistance": { "m_defined": true, "m_value": 10.0 },
+              "moveSpeed": { "m_defined": true, "m_value": 0.65 },
+              "attackSpeed": { "m_defined": true, "m_value": 100.0 },
+              "baseAttackTime": { "m_defined": true, "m_value": 2.0 },
+              "blockCnt": { "m_defined": true, "m_value": 1 },
+              "massLevel": { "m_defined": true, "m_value": 2 },
+              "hpRecoveryPerSec": { "m_defined": true, "m_value": 0.0 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "foe_hornet",
+      "value": [
+        {
+          "level": 0,
+          "enemyData": {
+            "name": { "m_defined": true, "m_value": "Sky Drone" },
+            "prefabKey": { "m_defined": true, "m_value": "foe_hornet" },
+            "levelType": { "m_defined": true, "m_value": 0 },
+            "applyWay": { "m_defined": true, "m_value": 2 },
+            "motion": { "m_defined": true, "m_value": 1 },
+            "rangeRadius": { "m_defined": true, "m_value": 1.6 },
+            "lifePointReduce": { "m_defined": true, "m_value": 1 },
+            "attributes": {
+              "maxHp": { "m_defined": true, "m_value": 1550 },
+              "atk": { "m_defined": true, "m_value": 210 },
+              "def": { "m_defined": true, "m_value": 110 },
+              "magicResistance": { "m_defined": true, "m_value": 15.0 },
+              "moveSpeed": { "m_defined": true, "m_value": 0.85 },
+              "attackSpeed": { "m_defined": true, "m_value": 100.0 },
+              "baseAttackTime": { "m_defined": true, "m_value": 2.1 },
+              "blockCnt": { "m_defined": true, "m_value": 1 },
+              "massLevel": { "m_defined": true, "m_value": 1 },
+              "hpRecoveryPerSec": { "m_defined": true, "m_value": 0.0 }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "foe_citadel_warden",
+      "value": [
+        {
+          "level": 0,
+          "enemyData": {
+            "name": { "m_defined": true, "m_value": "Iron Warden" },
+            "prefabKey": { "m_defined": true, "m_value": "foe_citadel_warden" },
+            "levelType": { "m_defined": true, "m_value": 2 },
+            "applyWay": { "m_defined": true, "m_value": 1 },
+            "motion": { "m_defined": true, "m_value": 0 },
+            "rangeRadius": { "m_defined": true, "m_value": 0.0 },
+            "lifePointReduce": { "m_defined": true, "m_value": 2 },
+            "attributes": {
+              "maxHp": { "m_defined": true, "m_value": 9800 },
+              "atk": { "m_defined": true, "m_value": 480 },
+              "def": { "m_defined": true, "m_value": 360 },
+              "magicResistance": { "m_defined": true, "m_value": 25.0 },
+              "moveSpeed": { "m_defined": true, "m_value": 0.45 },
+              "attackSpeed": { "m_defined": true, "m_value": 100.0 },
+              "baseAttackTime": { "m_defined": true, "m_value": 2.2 },
+              "blockCnt": { "m_defined": true, "m_value": 2 },
+              "massLevel": { "m_defined": true, "m_value": 4 },
+              "hpRecoveryPerSec": { "m_defined": true, "m_value": 12.0 }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

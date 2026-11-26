@@ -1,0 +1,1 @@
+{"schema":"arknights.m1.modifier-cancel.v1","contract":"deltaType==0 short-circuits true; otherwise MathUtil.IsZero(get_value)","epsilon_host":"existing current81 FP MathUtil epsilon: enemy_sm::IS_ZERO_RAW; strict abs(value)<epsilon"}

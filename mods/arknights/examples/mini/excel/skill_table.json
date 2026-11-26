@@ -1,0 +1,127 @@
+{
+  "skill_blade_overdrive": {
+    "skillId": "skill_blade_overdrive",
+    "levels": [
+      {
+        "name": "Overdrive Slash",
+        "rangeId": null,
+        "description": "ATK +{atk:0%}, ASPD +{attack_speed} for {duration}s.",
+        "skillType": 1,
+        "durationType": 0,
+        "duration": 15.0,
+        "spData": {
+          "spType": 1,
+          "spCost": 20,
+          "initSp": 10,
+          "increment": 1.0,
+          "maxChargeTime": 1
+        },
+        "prefabId": "skill_blade_overdrive",
+        "blackboard": [
+          { "key": "atk", "value": 0.65 },
+          { "key": "attack_speed", "value": 25.0 }
+        ]
+      }
+    ]
+  },
+  "skill_bastion_wall": {
+    "skillId": "skill_bastion_wall",
+    "levels": [
+      {
+        "name": "Bulwark Stance",
+        "rangeId": null,
+        "description": "DEF +{def:0%}, Max HP +{max_hp:0%} for {duration}s.",
+        "skillType": 1,
+        "durationType": 0,
+        "duration": 16.0,
+        "spData": {
+          "spType": 1,
+          "spCost": 22,
+          "initSp": 12,
+          "increment": 1.0,
+          "maxChargeTime": 1
+        },
+        "prefabId": "skill_bastion_wall",
+        "blackboard": [
+          { "key": "def", "value": 0.85 },
+          { "key": "max_hp", "value": 0.2 }
+        ]
+      }
+    ]
+  },
+  "skill_rapid_volley": {
+    "skillId": "skill_rapid_volley",
+    "levels": [
+      {
+        "name": "Gale Volley",
+        "rangeId": null,
+        "description": "Automatically activates: ATK +{atk:0%}, ASPD +{attack_speed} for {duration}s.",
+        "skillType": 2,
+        "durationType": 0,
+        "duration": 12.0,
+        "spData": {
+          "spType": 1,
+          "spCost": 14,
+          "initSp": 6,
+          "increment": 1.0,
+          "maxChargeTime": 1
+        },
+        "prefabId": "skill_rapid_volley",
+        "blackboard": [
+          { "key": "atk", "value": 0.25 },
+          { "key": "attack_speed", "value": 60.0 }
+        ]
+      }
+    ]
+  },
+  "skill_prism_surge": {
+    "skillId": "skill_prism_surge",
+    "levels": [
+      {
+        "name": "Prismatic Surge",
+        "rangeId": null,
+        "description": "ATK +{atk:0%}, ASPD +{attack_speed} for {duration}s.",
+        "skillType": 1,
+        "durationType": 0,
+        "duration": 14.0,
+        "spData": {
+          "spType": 1,
+          "spCost": 22,
+          "initSp": 12,
+          "increment": 1.0,
+          "maxChargeTime": 1
+        },
+        "prefabId": "skill_prism_surge",
+        "blackboard": [
+          { "key": "atk", "value": 0.75 },
+          { "key": "attack_speed", "value": 20.0 }
+        ]
+      }
+    ]
+  },
+  "skill_vital_beacon": {
+    "skillId": "skill_vital_beacon",
+    "levels": [
+      {
+        "name": "Vital Beacon",
+        "rangeId": null,
+        "description": "Healing ATK +{atk:0%}, ASPD +{attack_speed} for {duration}s.",
+        "skillType": 1,
+        "durationType": 0,
+        "duration": 15.0,
+        "spData": {
+          "spType": 1,
+          "spCost": 20,
+          "initSp": 10,
+          "increment": 1.0,
+          "maxChargeTime": 1
+        },
+        "prefabId": "skill_vital_beacon",
+        "blackboard": [
+          { "key": "atk", "value": 0.7 },
+          { "key": "attack_speed", "value": 30.0 }
+        ]
+      }
+    ]
+  }
+}

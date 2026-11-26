@@ -1,0 +1,154 @@
+{
+  "schema": "ak_rules.custom-profiles.v1",
+  "operators": {
+    "unit_blade_striker": {
+      "buildable_type": 1,
+      "advanced_buildable_mask": 1,
+      "attack_class": "MeleeAttack",
+      "damage_type": "physical",
+      "fly_first": false,
+      "clip": 0.9,
+      "pre_delay": 0.35,
+      "escape_time": 0.1,
+      "talents": [
+        { "kind": "stack_on_kill", "attr": "atk", "formula": "multiplier", "key": "atk", "max_stack_key": "max_stack_cnt" }
+      ]
+    },
+    "unit_iron_bastion": {
+      "buildable_type": 1,
+      "advanced_buildable_mask": 1,
+      "attack_class": "MeleeAttack",
+      "damage_type": "physical",
+      "fly_first": false,
+      "clip": 1.0,
+      "pre_delay": 0.4,
+      "escape_time": 0.1,
+      "talents": [
+        { "kind": "attr_while_blocking", "attr": "def", "formula": "multiplier", "key": "def", "cnt_key": "cnt" }
+      ]
+    },
+    "unit_sky_archer": {
+      "buildable_type": 2,
+      "advanced_buildable_mask": 1,
+      "attack_class": "RangedAttack",
+      "damage_type": "physical",
+      "fly_first": true,
+      "clip": 0.8,
+      "pre_delay": 0.25,
+      "escape_time": 0.08,
+      "talents": [
+        { "kind": "atk_scale_vs_flying", "key": "atk_scale" }
+      ]
+    },
+    "unit_prism_caster": {
+      "buildable_type": 2,
+      "advanced_buildable_mask": 1,
+      "attack_class": "RangedAttack",
+      "damage_type": "magical",
+      "fly_first": false,
+      "clip": 1.1,
+      "pre_delay": 0.45,
+      "escape_time": 0.1,
+      "talents": [
+        { "kind": "penetrate_fixed", "damage_type": "magical", "key": "magic_resist_penetrate_fixed" }
+      ]
+    },
+    "unit_lantern_medic": {
+      "buildable_type": 2,
+      "advanced_buildable_mask": 1,
+      "attack_class": "RangedHeal",
+      "damage_type": "heal",
+      "fly_first": false,
+      "clip": 1.2,
+      "pre_delay": 0.5,
+      "escape_time": 0.1,
+      "talents": [
+        { "kind": "initial_cost", "key": "cost" },
+        { "kind": "born_sp", "key": "sp" }
+      ]
+    }
+  },
+  "skills": {
+    "skill_blade_overdrive": {
+      "recover_sp_when_affecting": false,
+      "mods": [
+        { "attr": "atk", "formula": "multiplier", "key": "atk" },
+        { "attr": "attack_speed", "formula": "addition", "key": "attack_speed" }
+      ]
+    },
+    "skill_bastion_wall": {
+      "recover_sp_when_affecting": false,
+      "mods": [
+        { "attr": "def", "formula": "multiplier", "key": "def" },
+        { "attr": "max_hp", "formula": "multiplier", "key": "max_hp" }
+      ]
+    },
+    "skill_rapid_volley": {
+      "recover_sp_when_affecting": false,
+      "mods": [
+        { "attr": "atk", "formula": "multiplier", "key": "atk" },
+        { "attr": "attack_speed", "formula": "addition", "key": "attack_speed" }
+      ]
+    },
+    "skill_prism_surge": {
+      "recover_sp_when_affecting": false,
+      "mods": [
+        { "attr": "atk", "formula": "multiplier", "key": "atk" },
+        { "attr": "attack_speed", "formula": "addition", "key": "attack_speed" }
+      ]
+    },
+    "skill_vital_beacon": {
+      "recover_sp_when_affecting": false,
+      "mods": [
+        { "attr": "atk", "formula": "multiplier", "key": "atk" },
+        { "attr": "attack_speed", "formula": "addition", "key": "attack_speed" }
+      ]
+    }
+  },
+  "enemies": {
+    "foe_sprinter": {
+      "side": "enemy",
+      "block_volume": 1,
+      "collider_radius": 0.22,
+      "damage_type": "physical",
+      "attack_class": "MeleeAttack",
+      "ranged": false,
+      "clip": 0.8,
+      "pre_delay": 0.3,
+      "escape_time": 0.05
+    },
+    "foe_ironback": {
+      "side": "enemy",
+      "block_volume": 1,
+      "collider_radius": 0.28,
+      "damage_type": "physical",
+      "attack_class": "MeleeAttack",
+      "ranged": false,
+      "clip": 1.1,
+      "pre_delay": 0.45,
+      "escape_time": 0.1
+    },
+    "foe_hornet": {
+      "side": "enemy",
+      "block_volume": 1,
+      "collider_radius": 0.24,
+      "damage_type": "magical",
+      "attack_class": "RangedAttack",
+      "ranged": true,
+      "clip": 1.0,
+      "pre_delay": 0.4,
+      "escape_time": 0.1
+    },
+    "foe_citadel_warden": {
+      "side": "enemy",
+      "block_volume": 2,
+      "collider_radius": 0.34,
+      "damage_type": "physical",
+      "attack_class": "MeleeAttack",
+      "ranged": false,
+      "clip": 1.3,
+      "pre_delay": 0.55,
+      "escape_time": 0.12
+    }
+  }
+}

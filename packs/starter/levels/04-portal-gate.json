@@ -1,0 +1,85 @@
+{
+  "id": "portal-gate",
+  "name": "Portal Gate",
+  "description": "Ground enemies jump across the water through a portal and cross embers near the goal. Fliers ignore it all.",
+  "map": {
+    "legend": {
+      "#": "wall",
+      "^": "platform",
+      "+": "shrine",
+      ".": "road",
+      "~": "water",
+      "O": "portal",
+      "*": "ember",
+      "S": "spawn",
+      "G": "goal"
+    },
+    "rows": [
+      "^^^^^^^^^^^^^",
+      "^^^+^^~~~^^+^",
+      "^^^^^^~~~^^^^",
+      "S....O~~O.*.G",
+      "^^^^^^~~~^^^^",
+      "^^^+^^~~~^^+^",
+      "^^^^^^^^^^^^^"
+    ],
+    "teleports": [{ "from": [5, 3], "to": [8, 3] }]
+  },
+  "routes": {
+    "ground": { "move": "ground", "points": [{ "at": [0, 3] }, { "at": [12, 3] }] },
+    "sky": { "move": "air", "points": [{ "at": [0, 3] }, { "at": [12, 3] }] }
+  },
+  "waves": [
+    {
+      "delay": 3,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "gloomling", "route": "ground", "count": 4, "interval": 3 },
+            { "delay": 5, "enemy": "hexcaster", "route": "ground", "count": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 26,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "wisp", "route": "sky", "count": 4, "interval": 3.5 },
+            { "delay": 6, "enemy": "skitter", "route": "ground", "count": 5, "interval": 1.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 26,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "bulwark", "route": "ground", "count": 2, "interval": 12 },
+            { "delay": 3, "enemy": "hexcaster", "route": "ground", "count": 2, "interval": 7 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 32,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "bulwark", "route": "ground", "count": 1 },
+            { "delay": 2, "enemy": "wisp", "route": "sky", "count": 4, "interval": 3 },
+            { "delay": 5, "enemy": "thornshot", "route": "ground", "count": 3, "interval": 5 },
+            { "delay": 20, "enemy": "brute", "route": "ground", "count": 1 }
+          ]
+        }
+      ]
+    }
+  ],
+  "start_cost": 20,
+  "max_cost": 99,
+  "cost_regen": 1.3,
+  "life_points": 4,
+  "suggested_squad": ["knight", "lancer", "bowman", "frost", "medic", "pyro"]
+}

@@ -1,0 +1,28 @@
+{
+  "enemyData": {
+    "foe_sprinter": {
+      "enemyId": "foe_sprinter",
+      "name": "Ash Runner",
+      "description": "Fast lightly armored runner.",
+      "abilityList": []
+    },
+    "foe_ironback": {
+      "enemyId": "foe_ironback",
+      "name": "Shieldbearer",
+      "description": "Heavily armored melee soldier vulnerable to magic.",
+      "abilityList": []
+    },
+    "foe_hornet": {
+      "enemyId": "foe_hornet",
+      "name": "Sky Drone",
+      "description": "Airborne ranged unit that ignores ground blockers.",
+      "abilityList": []
+    },
+    "foe_citadel_warden": {
+      "enemyId": "foe_citadel_warden",
+      "name": "Iron Warden",
+      "description": "Heavy boss requiring 2 block capacity and sustained firepower.",
+      "abilityList": []
+    }
+  }
+}

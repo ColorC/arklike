@@ -1,0 +1,150 @@
+[
+  {
+    "id": "hold_the_line",
+    "name": "Hold the Line",
+    "sp": { "gain": "time", "cost": 14, "initial": 6 },
+    "trigger": "manual",
+    "duration": 8,
+    "effects": [{ "do": "buff", "id": "guard_up", "to": "self" }]
+  },
+  {
+    "id": "flurry",
+    "name": "Flurry",
+    "sp": { "gain": "time", "cost": 10, "initial": 4 },
+    "trigger": "auto",
+    "duration": 6,
+    "needs_target": true,
+    "effects": [{ "do": "buff", "id": "flurry", "duration": 6, "to": "self" }]
+  },
+  {
+    "id": "piercing_line",
+    "name": "Piercing Line",
+    "sp": { "gain": "time", "cost": 16, "initial": 8 },
+    "trigger": "manual",
+    "needs_target": true,
+    "effects": [
+      {
+        "do": "damage",
+        "amount": { "atk": 2.2 },
+        "kind": "physical",
+        "to": { "scope": "range", "side": "enemies" }
+      }
+    ]
+  },
+  {
+    "id": "volley",
+    "name": "Volley",
+    "sp": { "gain": "time", "cost": 20, "initial": 8 },
+    "trigger": "manual",
+    "duration": 10,
+    "needs_target": true,
+    "effects": [{ "do": "buff", "id": "volley", "to": "self" }]
+  },
+  {
+    "id": "meteor",
+    "name": "Meteor",
+    "sp": { "gain": "time", "cost": 26, "initial": 14 },
+    "trigger": "manual",
+    "needs_target": true,
+    "effects": [
+      {
+        "do": "damage",
+        "amount": { "atk": 2.6 },
+        "kind": "magical",
+        "to": { "scope": "area_target", "side": "enemies", "radius": 1.6 }
+      }
+    ]
+  },
+  {
+    "id": "mending_light",
+    "name": "Mending Light",
+    "sp": { "gain": "time", "cost": 20, "initial": 10 },
+    "trigger": "manual",
+    "effects": [{ "do": "heal", "amount": { "atk": 1.5 }, "to": { "scope": "range", "side": "allies" } }]
+  },
+  {
+    "id": "cold_snap",
+    "name": "Cold Snap",
+    "sp": { "gain": "time", "cost": 24, "initial": 12 },
+    "trigger": "manual",
+    "needs_target": true,
+    "effects": [
+      {
+        "do": "buff",
+        "id": "frozen",
+        "duration": 2.5,
+        "to": { "scope": "area_target", "side": "enemies", "radius": 2.0 }
+      }
+    ]
+  },
+  {
+    "id": "idol_call",
+    "name": "Idol Call",
+    "sp": { "gain": "time", "cost": 18, "initial": 8 },
+    "trigger": "manual",
+    "needs_target": true,
+    "effects": [{ "do": "summon", "unit": "stone_idol", "count": 2 }]
+  },
+  {
+    "id": "dividend",
+    "name": "Dividend",
+    "sp": { "gain": "time", "cost": 14, "initial": 6 },
+    "trigger": "manual",
+    "effects": [{ "do": "gain_cost", "amount": 8 }]
+  },
+  {
+    "id": "shove",
+    "name": "Shove",
+    "sp": { "gain": "time", "cost": 12, "initial": 6 },
+    "trigger": "manual",
+    "needs_target": true,
+    "effects": [
+      {
+        "do": "displace",
+        "tiles": 2.5,
+        "to": { "scope": "area_self", "side": "enemies", "radius": 1.8, "filter": { "flying": false } }
+      }
+    ]
+  },
+  {
+    "id": "shield_wall",
+    "name": "Shield Wall",
+    "sp": { "gain": "time", "cost": 9, "initial": 4 },
+    "trigger": "auto",
+    "duration": 4,
+    "effects": [{ "do": "buff", "id": "stone_skin", "to": "self" }]
+  },
+  {
+    "id": "ground_slam",
+    "name": "Ground Slam",
+    "sp": { "gain": "time", "cost": 8, "initial": 5 },
+    "trigger": "auto",
+    "needs_target": true,
+    "effects": [
+      {
+        "do": "damage",
+        "amount": { "atk": 1.0 },
+        "kind": "physical",
+        "to": { "scope": "area_self", "side": "enemies", "radius": 1.7 }
+      }
+    ]
+  },
+  {
+    "id": "call_minions",
+    "name": "Call Minions",
+    "sp": { "gain": "time", "cost": 15, "initial": 9 },
+    "trigger": "auto",
+    "effects": [{ "do": "spawn", "enemy": "gloomling", "count": 2 }]
+  },
+  {
+    "id": "unleash",
+    "name": "Unleash",
+    "sp": { "gain": "none", "cost": 1, "initial": 1 },
+    "trigger": "auto",
+    "when": { "hp_below": 0.5 },
+    "effects": [
+      { "do": "buff", "id": "enrage", "to": "self" },
+      { "do": "heal", "amount": { "max_hp": 0.05 }, "to": "self" }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+{"schema":"arknights.m1.motion-mask.v1","enums":{"MotionMask":{"members":{"NONE":{"value":0},"WALK_ONLY":{"value":1},"FLY_ONLY":{"value":2},"ALL":{"value":3}}}}}

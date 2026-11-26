@@ -1,0 +1,405 @@
+{
+  "unit_blade_striker": {
+    "name": "Kestrel",
+    "description": "Blocks up to 2 ground hostiles and strikes enemies ahead.",
+    "rarity": "TIER_5",
+    "profession": "WARRIOR",
+    "subProfessionId": "fighter_mini",
+    "position": "MELEE",
+    "phases": [
+      {
+        "rangeId": "rng_melee_2",
+        "maxLevel": 50,
+        "attributesKeyFrames": [
+          {
+            "level": 1,
+            "data": {
+              "maxHp": 1800,
+              "atk": 440,
+              "def": 260,
+              "magicResistance": 0.0,
+              "cost": 15,
+              "blockCnt": 2,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.25,
+              "respawnTime": 50,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          },
+          {
+            "level": 50,
+            "data": {
+              "maxHp": 2400,
+              "atk": 560,
+              "def": 340,
+              "magicResistance": 0.0,
+              "cost": 15,
+              "blockCnt": 2,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.25,
+              "respawnTime": 50,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "skillId": "skill_blade_overdrive",
+        "overridePrefabKey": null
+      }
+    ],
+    "talents": [
+      {
+        "candidates": [
+          {
+            "unlockCondition": { "phase": 0, "level": 1 },
+            "requiredPotentialRank": 0,
+            "prefabKey": "1",
+            "name": "Battle Momentum",
+            "description": "Gains +10% ATK after each defeat, stacking up to 4 times.",
+            "blackboard": [
+              { "key": "atk", "value": 0.1 },
+              { "key": "max_stack_cnt", "value": 4.0 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unit_iron_bastion": {
+    "name": "Aegis",
+    "description": "Heavy frontline guardian capable of blocking 3 ground hostiles.",
+    "rarity": "TIER_5",
+    "profession": "TANK",
+    "subProfessionId": "protector_mini",
+    "position": "MELEE",
+    "phases": [
+      {
+        "rangeId": "rng_melee_1",
+        "maxLevel": 50,
+        "attributesKeyFrames": [
+          {
+            "level": 1,
+            "data": {
+              "maxHp": 2800,
+              "atk": 300,
+              "def": 520,
+              "magicResistance": 10.0,
+              "cost": 18,
+              "blockCnt": 3,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.2,
+              "respawnTime": 55,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          },
+          {
+            "level": 50,
+            "data": {
+              "maxHp": 3600,
+              "atk": 380,
+              "def": 680,
+              "magicResistance": 10.0,
+              "cost": 18,
+              "blockCnt": 3,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.2,
+              "respawnTime": 55,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "skillId": "skill_bastion_wall",
+        "overridePrefabKey": null
+      }
+    ],
+    "talents": [
+      {
+        "candidates": [
+          {
+            "unlockCondition": { "phase": 0, "level": 1 },
+            "requiredPotentialRank": 0,
+            "prefabKey": "1",
+            "name": "Anchored Shield",
+            "description": "Gains +25% DEF while blocking at least 1 enemy.",
+            "blackboard": [
+              { "key": "def", "value": 0.25 },
+              { "key": "cnt", "value": 1.0 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unit_sky_archer": {
+    "name": "Swiftbow",
+    "description": "High-ground marksman who prioritizes aerial enemies first.",
+    "rarity": "TIER_5",
+    "profession": "SNIPER",
+    "subProfessionId": "fastshot",
+    "position": "RANGED",
+    "phases": [
+      {
+        "rangeId": "rng_sniper_3x3",
+        "maxLevel": 50,
+        "attributesKeyFrames": [
+          {
+            "level": 1,
+            "data": {
+              "maxHp": 1200,
+              "atk": 410,
+              "def": 130,
+              "magicResistance": 0.0,
+              "cost": 12,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.0,
+              "respawnTime": 45,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          },
+          {
+            "level": 50,
+            "data": {
+              "maxHp": 1550,
+              "atk": 520,
+              "def": 170,
+              "magicResistance": 0.0,
+              "cost": 12,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.0,
+              "respawnTime": 45,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "skillId": "skill_rapid_volley",
+        "overridePrefabKey": null
+      }
+    ],
+    "talents": [
+      {
+        "candidates": [
+          {
+            "unlockCondition": { "phase": 0, "level": 1 },
+            "requiredPotentialRank": 0,
+            "prefabKey": "1",
+            "name": "Sky Hunter",
+            "description": "Deals 135% ATK when targeting airborne enemies.",
+            "blackboard": [
+              { "key": "atk_scale", "value": 1.35 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unit_prism_caster": {
+    "name": "Lumen",
+    "description": "Ranged arcanist dealing elemental magic damage that bypasses armor.",
+    "rarity": "TIER_5",
+    "profession": "CASTER",
+    "subProfessionId": "corecaster_mini",
+    "position": "RANGED",
+    "phases": [
+      {
+        "rangeId": "rng_caster_3x2",
+        "maxLevel": 50,
+        "attributesKeyFrames": [
+          {
+            "level": 1,
+            "data": {
+              "maxHp": 1250,
+              "atk": 500,
+              "def": 110,
+              "magicResistance": 20.0,
+              "cost": 19,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.55,
+              "respawnTime": 55,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          },
+          {
+            "level": 50,
+            "data": {
+              "maxHp": 1600,
+              "atk": 640,
+              "def": 140,
+              "magicResistance": 20.0,
+              "cost": 19,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 1.55,
+              "respawnTime": 55,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "skillId": "skill_prism_surge",
+        "overridePrefabKey": null
+      }
+    ],
+    "talents": [
+      {
+        "candidates": [
+          {
+            "unlockCondition": { "phase": 0, "level": 1 },
+            "requiredPotentialRank": 0,
+            "prefabKey": "1",
+            "name": "Arcane Pierce",
+            "description": "Attacks ignore 15 points of enemy magic resistance.",
+            "blackboard": [
+              { "key": "magic_resist_penetrate_fixed", "value": 15.0 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unit_lantern_medic": {
+    "name": "Solace",
+    "description": "Field medic who restores HP to injured allies within range.",
+    "rarity": "TIER_5",
+    "profession": "MEDIC",
+    "subProfessionId": "physician",
+    "position": "RANGED",
+    "phases": [
+      {
+        "rangeId": "rng_medic_3x2",
+        "maxLevel": 50,
+        "attributesKeyFrames": [
+          {
+            "level": 1,
+            "data": {
+              "maxHp": 1300,
+              "atk": 380,
+              "def": 120,
+              "magicResistance": 10.0,
+              "cost": 16,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 2.3,
+              "respawnTime": 50,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          },
+          {
+            "level": 50,
+            "data": {
+              "maxHp": 1650,
+              "atk": 470,
+              "def": 150,
+              "magicResistance": 10.0,
+              "cost": 16,
+              "blockCnt": 1,
+              "moveSpeed": 1.0,
+              "attackSpeed": 100.0,
+              "baseAttackTime": 2.3,
+              "respawnTime": 50,
+              "hpRecoveryPerSec": 0.0,
+              "spRecoveryPerSec": 1.0,
+              "maxDeployCount": 1,
+              "massLevel": 0,
+              "baseForceLevel": 0,
+              "tauntLevel": 0
+            }
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "skillId": "skill_vital_beacon",
+        "overridePrefabKey": null
+      }
+    ],
+    "talents": [
+      {
+        "candidates": [
+          {
+            "unlockCondition": { "phase": 0, "level": 1 },
+            "requiredPotentialRank": 0,
+            "prefabKey": "1",
+            "name": "Field Readiness",
+            "description": "Adds +4 initial deployment points and begins with +6 SP on deploy.",
+            "blackboard": [
+              { "key": "cost", "value": 4.0 },
+              { "key": "sp", "value": 6.0 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

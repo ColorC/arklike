@@ -1,0 +1,7 @@
+{
+  "id": "starter",
+  "name": "Starter Pack",
+  "version": "0.1.0",
+  "format": 1,
+  "description": "Original example content shipped with gridtd-core: ten tile kinds, eight enemies, ten units and five levels."
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>td-core — Tactical Cel Chibi &amp; VFX Demo</title>
+<style>
+  :root {
+    --bg: #121824; --panel: #1a2232; --line: #2d3950; --text: #eef3fa; --muted: #93a1b8;
+    --accent: #4ec3ff; --good: #4ae69a; --bad: #ff6374; --warn: #ffd859; --vfx: #b08cff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center;
+           padding: 10px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 15px; margin: 0 6px 0 0; font-weight: 700; letter-spacing: .02em; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  select, button { background: #232e42; color: var(--text); border: 1px solid var(--line);
+                   border-radius: 6px; padding: 5px 10px; font: inherit; cursor: pointer; }
+  button:hover:not(:disabled), select:hover { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: default; }
+  button.on { background: #1d4266; border-color: var(--accent); color: #eef7ff; }
+  .group { display: flex; gap: 4px; align-items: center; }
+  .hud { margin-left: auto; display: flex; gap: 14px; font-variant-numeric: tabular-nums; }
+  .hud b { color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 292px; gap: 12px; padding: 12px 14px; }
+  @media (max-width: 880px) { main { grid-template-columns: 1fr; } }
+  #stage { position: relative; align-self: start; background: #141b26; border: 1px solid var(--line);
+           border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  #cv { display: block; width: 100%; height: auto; }
+  #fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #badge { position: absolute; left: 10px; bottom: 8px; padding: 3px 10px; border-radius: 999px;
+           background: rgba(16, 23, 36, .84); border: 1px solid #354560; font-size: 11px; color: #b7c6dd;
+           pointer-events: none; }
+  #banner { position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+            flex-direction: column; gap: 10px; background: rgba(12,17,26,.72); font-size: 32px; font-weight: 800; }
+  #banner.show { display: flex; }
+  #banner small { font-size: 14px; font-weight: 400; color: var(--muted); }
+  aside { display: flex; flex-direction: column; gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .card h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; }
+  #squad { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .slot { position: relative; display: flex; align-items: center; gap: 6px; padding: 5px 7px;
+          border: 1px solid var(--line); border-radius: 7px; background: #212c40;
+          cursor: pointer; overflow: hidden; min-height: 48px; }
+  .slot.sel { border-color: var(--accent); background: #1c4063; }
+  .slot.dim { opacity: .52; }
+  .slot .thumb { width: 36px; height: 36px; object-fit: contain; flex: 0 0 36px;
+                 background: rgba(14, 20, 32, 0.55); border-radius: 5px; padding: 2px; }
+  .slot .meta { flex: 1; min-width: 0; }
+  .slot .top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+  .slot .nm { font-weight: 600; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .slot .g { font-weight: 700; color: var(--accent); margin-right: 4px; }
+  .slot .c { color: var(--warn); font-weight: 700; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .slot .s { display: block; font-size: 10px; color: var(--muted); }
+  .slot .cd { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--bad); }
+  #info { min-height: 92px; font-size: 13px; }
+  #info .row { display: flex; justify-content: space-between; gap: 8px; margin: 2px 0; }
+  #info button { width: 100%; margin-top: 6px; }
+  #log { white-space: pre-wrap; font: 11px/1.45 ui-monospace, Consolas, monospace; color: var(--muted);
+         max-height: 165px; overflow: auto; }
+  #toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: #3a1d24;
+           border: 1px solid var(--bad); padding: 6px 14px; border-radius: 6px; opacity: 0; transition: opacity .2s;
+           pointer-events: none; }
+  #toast.show { opacity: 1; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  kbd { background: #2a3548; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; font-size: 11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>td-core <span>cel chibi + VFX</span></h1>
+  <div class="group">
+    <label for="mode">Pack</label>
+    <select id="mode">
+      <option value="starter">Starter Pack (Live WASM)</option>
+      <option value="rulepack-live">Rule-Pack 示例（自带原创数据，实时）</option>
+      <option value="rulepack">Rule-Pack 预录回放（需自备数据包复现）</option>
+    </select>
+  </div>
+  <div class="group"><label for="level">Level</label><select id="level"></select></div>
+  <div class="group">
+    <button id="pause">Pause</button>
+    <button data-speed="1" class="on">1x</button>
+    <button data-speed="2">2x</button>
+    <button data-speed="4">4x</button>
+  </div>
+  <div class="group">
+    <button id="auto" title="Let the built-in greedy AI play">AI play</button>
+    <button id="restart">Restart</button>
+    <button id="replay" title="Play the recorded winning command log">Replay</button>
+    <button id="vfx" class="on" title="Toggle crisp cel WebGL VFX">Cel VFX</button>
+    <button id="loadData" title="Load your own local data directory in browser (no upload)">Load Data Dir</button>
+    <input id="dataDirInput" type="file" webkitdirectory multiple hidden>
+  </div>
+  <div class="hud">
+    <span>Cost <b id="cost">0</b></span>
+    <span>Lives <b id="lives">0</b></span>
+    <span>Wave <b id="wave">0</b></span>
+    <span>Left <b id="left">0</b></span>
+    <span>Time <b id="time">0</b>s</span>
+  </div>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="cv" width="960" height="540"></canvas>
+    <canvas id="fx" width="960" height="540"></canvas>
+    <div id="badge">Cel Chibi (CC BY 4.0) · Crisp Cel WebGL VFX</div>
+    <div id="banner"><span id="bannerText"></span><small>Press Restart to run again</small></div>
+  </div>
+  <aside>
+    <div class="card">
+      <h2>Squad</h2>
+      <div id="squad"></div>
+      <div class="hint">Pick a unit, click a highlighted tile. Facing: <b id="facing">right</b>
+        (<kbd>R</kbd> / right-click). <kbd>1</kbd>-<kbd>9</kbd> select, <kbd>Space</kbd> pause.</div>
+    </div>
+    <div class="card"><h2>Selection</h2><div id="info">Click a unit on the map.</div></div>
+    <div class="card"><h2>Battle Log</h2><div id="log"></div></div>
+  </aside>
+</main>
+<div id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

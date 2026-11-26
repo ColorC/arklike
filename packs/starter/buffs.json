@@ -1,0 +1,127 @@
+[
+  {
+    "id": "bogged",
+    "name": "Bogged",
+    "tags": ["slow"],
+    "mods": [{ "stat": "move_speed", "op": "scale", "value": -0.4 }]
+  },
+  {
+    "id": "scorched",
+    "name": "Scorched",
+    "tags": ["fire"],
+    "periodic": [{ "every": 0.5, "effects": [{ "do": "damage", "amount": 14, "kind": "true", "to": "self" }] }]
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "tags": ["aura"],
+    "mods": [{ "stat": "atk", "op": "scale", "value": 0.15 }]
+  },
+  {
+    "id": "chilled",
+    "name": "Chilled",
+    "tags": ["slow"],
+    "duration": 2.5,
+    "mods": [
+      { "stat": "move_speed", "op": "scale", "value": -0.5 },
+      { "stat": "attack_interval", "op": "scale", "value": 0.25 }
+    ]
+  },
+  { "id": "frozen", "name": "Frozen", "tags": ["control"], "duration": 2.5, "flags": ["stun"] },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "tags": ["curse"],
+    "duration": 4,
+    "mods": [{ "stat": "atk", "op": "scale", "value": -0.25 }]
+  },
+  {
+    "id": "guard_up",
+    "name": "Guard Up",
+    "duration": 8,
+    "mods": [
+      { "stat": "def", "op": "scale", "value": 0.7 },
+      { "stat": "damage_taken", "op": "mul", "value": 0.8 }
+    ]
+  },
+  {
+    "id": "volley",
+    "name": "Volley",
+    "duration": 10,
+    "mods": [
+      { "stat": "atk", "op": "scale", "value": 0.7 },
+      { "stat": "attack_interval", "op": "scale", "value": -0.25 }
+    ]
+  },
+  {
+    "id": "flurry",
+    "name": "Flurry",
+    "duration": 6,
+    "mods": [{ "stat": "attack_interval", "op": "scale", "value": -0.45 }]
+  },
+  {
+    "id": "stone_skin",
+    "name": "Stone Skin",
+    "duration": 4,
+    "mods": [
+      { "stat": "def", "op": "scale", "value": 1.0 },
+      { "stat": "move_speed", "op": "scale", "value": -0.5 }
+    ]
+  },
+  {
+    "id": "enrage",
+    "name": "Enrage",
+    "stacking": "ignore",
+    "mods": [
+      { "stat": "atk", "op": "scale", "value": 0.5 },
+      { "stat": "move_speed", "op": "scale", "value": 0.4 },
+      { "stat": "attack_interval", "op": "scale", "value": -0.25 }
+    ]
+  },
+  {
+    "id": "retaliate",
+    "name": "Retaliate",
+    "tags": ["passive"],
+    "on": [
+      {
+        "event": "hurt",
+        "chance": 0.5,
+        "effects": [{ "do": "damage", "amount": { "atk": 0.4 }, "kind": "true", "to": "trigger" }]
+      }
+    ]
+  },
+  {
+    "id": "bloodlust",
+    "name": "Bloodlust",
+    "tags": ["passive"],
+    "on": [{ "event": "kill", "effects": [{ "do": "heal", "amount": { "max_hp": 0.2 }, "to": "self" }] }]
+  },
+  {
+    "id": "income",
+    "name": "Income",
+    "tags": ["passive"],
+    "periodic": [{ "every": 4, "effects": [{ "do": "gain_cost", "amount": 1 }] }]
+  },
+  {
+    "id": "ward_pulse",
+    "name": "Ward Pulse",
+    "tags": ["passive"],
+    "periodic": [
+      {
+        "every": 3,
+        "effects": [
+          {
+            "do": "shield",
+            "amount": 60,
+            "to": {
+              "scope": "area_self",
+              "side": "allies",
+              "radius": 1.5,
+              "filter": { "not_self": true }
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

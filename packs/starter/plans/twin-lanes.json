@@ -1,0 +1,12 @@
+{
+  "level": "twin-lanes",
+  "squad": ["knight", "blade", "bowman", "medic", "pyro"],
+  "seed": 1,
+  "deploys": [
+    { "tick": 0, "unit": "knight", "at": [7, 3], "dir": "right" },
+    { "tick": 100, "unit": "bowman", "at": [8, 2], "dir": "right" },
+    { "tick": 360, "unit": "blade", "at": [8, 3], "dir": "right" },
+    { "tick": 640, "unit": "medic", "at": [9, 4], "dir": "right" },
+    { "tick": 1000, "unit": "pyro", "at": [8, 4], "dir": "right" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "stun": {
+    "buffKey": "stun",
+    "attributes": { "abnormalFlags": ["STUNNED"], "abnormalImmunes": [], "attributeModifiers": [] },
+    "lifeTimeType": "LIMITED",
+    "durationKey": "duration",
+    "overrideType": "STACK"
+  },
+  "sluggish": {
+    "buffKey": "sluggish",
+    "attributes": {
+      "abnormalFlags": ["SLOW"],
+      "abnormalImmunes": [],
+      "attributeModifiers": [
+        { "attributeType": "MOVE_SPEED", "formulaItem": "FINAL_SCALER", "value": -0.8 }
+      ]
+    },
+    "lifeTimeType": "LIMITED",
+    "durationKey": "duration",
+    "overrideType": "EXTEND"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "level": "first-steps",
+  "squad": ["knight", "bowman", "medic"],
+  "seed": 1,
+  "deploys": [
+    { "tick": 0, "unit": "knight", "at": [3, 1], "dir": "right" },
+    { "tick": 180, "unit": "bowman", "at": [4, 0], "dir": "right" },
+    { "tick": 760, "unit": "medic", "at": [3, 2], "dir": "right" }
+  ]
+}

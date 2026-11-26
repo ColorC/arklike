@@ -1,0 +1,21 @@
+[package]
+name = "arklike-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Command-line runner, replay verifier, and pack tool for td_core."
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "td-cli"
+path = "src/main.rs"
+
+[features]
+default = []
+ak-rules = ["dep:ak_rules"]
+arknights = ["ak-rules"]
+
+[dependencies]
+td_core = { package = "arklike-core", path = "../core" }
+ak_rules = { package = "arklike-arknights", path = "../../mods/arknights", optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

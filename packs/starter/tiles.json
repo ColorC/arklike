@@ -1,0 +1,33 @@
+[
+  { "id": "road", "name": "Road", "glyph": ".", "walkable": true, "deploy": "ground" },
+  { "id": "platform", "name": "Platform", "glyph": "^", "walkable": false, "deploy": "high" },
+  { "id": "wall", "name": "Wall", "glyph": "#", "walkable": false, "deploy": "none" },
+  { "id": "water", "name": "Water", "glyph": "~", "walkable": false, "deploy": "none" },
+  { "id": "spawn", "name": "Spawn", "glyph": "S", "walkable": true, "deploy": "none" },
+  { "id": "goal", "name": "Goal", "glyph": "G", "walkable": true, "deploy": "none" },
+  {
+    "id": "mud",
+    "name": "Mud",
+    "glyph": ",",
+    "walkable": true,
+    "deploy": "ground",
+    "aura": { "buff": "bogged", "affects": "enemies", "linger": 0.5 }
+  },
+  {
+    "id": "ember",
+    "name": "Embers",
+    "glyph": "*",
+    "walkable": true,
+    "deploy": "none",
+    "aura": { "buff": "scorched", "affects": "enemies", "linger": 0.5 }
+  },
+  { "id": "portal", "name": "Portal", "glyph": "O", "walkable": true, "deploy": "none" },
+  {
+    "id": "shrine",
+    "name": "Shrine",
+    "glyph": "+",
+    "walkable": false,
+    "deploy": "high",
+    "aura": { "buff": "blessed", "affects": "allies", "linger": 0.5 }
+  }
+]

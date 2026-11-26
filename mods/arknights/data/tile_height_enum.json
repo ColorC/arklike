@@ -1,0 +1,1 @@
+{"schema":"arknights.m1.tile-height-enum.v1","enums":{"HeightType":{"members":{"LOWLAND":{"value":0},"HIGHLAND":{"value":1},"E_NUM":{"value":2}}}}}

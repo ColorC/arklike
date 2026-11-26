@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "pack": "starter",
+  "level": "twin-lanes",
+  "squad": [
+    "knight",
+    "blade",
+    "bowman",
+    "medic",
+    "pyro"
+  ],
+  "seed": 1,
+  "commands": [
+    {
+      "tick": 0,
+      "cmd": "deploy",
+      "unit": "knight",
+      "at": [
+        7,
+        3
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 100,
+      "cmd": "deploy",
+      "unit": "bowman",
+      "at": [
+        8,
+        2
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 240,
+      "cmd": "skill",
+      "at": [
+        7,
+        3
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 360,
+      "cmd": "deploy",
+      "unit": "blade",
+      "at": [
+        8,
+        3
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 465,
+      "cmd": "skill",
+      "at": [
+        8,
+        2
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 640,
+      "cmd": "deploy",
+      "unit": "medic",
+      "at": [
+        9,
+        4
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 900,
+      "cmd": "skill",
+      "at": [
+        7,
+        3
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 940,
+      "cmd": "skill",
+      "at": [
+        9,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1000,
+      "cmd": "deploy",
+      "unit": "pyro",
+      "at": [
+        8,
+        4
+      ],
+      "dir": "right"
+    },
+    {
+      "tick": 1540,
+      "cmd": "skill",
+      "at": [
+        9,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1560,
+      "cmd": "skill",
+      "at": [
+        7,
+        3
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1700,
+      "cmd": "skill",
+      "at": [
+        8,
+        2
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 1925,
+      "cmd": "skill",
+      "at": [
+        8,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2140,
+      "cmd": "skill",
+      "at": [
+        9,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2220,
+      "cmd": "skill",
+      "at": [
+        7,
+        3
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2650,
+      "cmd": "skill",
+      "at": [
+        8,
+        2
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2740,
+      "cmd": "skill",
+      "at": [
+        9,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2795,
+      "cmd": "skill",
+      "at": [
+        8,
+        4
+      ],
+      "slot": 0
+    },
+    {
+      "tick": 2880,
+      "cmd": "skill",
+      "at": [
+        7,
+        3
+      ],
+      "slot": 0
+    }
+  ],
+  "result": {
+    "outcome": "won",
+    "ticks": 3066,
+    "lives": 4,
+    "event_count": 339,
+    "event_hash": "411726955fc8d813"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "first-steps",
+  "name": "First Steps",
+  "description": "Tutorial: one straight road. Block with a shieldbearer, shoot from the platforms, heal the front line.",
+  "map": {
+    "legend": { "#": "wall", "^": "platform", ".": "road", "S": "spawn", "G": "goal" },
+    "rows": ["#^^^^^^^^^#", "S.........G", "#^^^^^^^^^#"]
+  },
+  "routes": { "main": { "move": "ground", "points": [{ "at": [0, 1] }, { "at": [10, 1] }] } },
+  "waves": [
+    {
+      "delay": 3,
+      "fragments": [{ "actions": [{ "enemy": "gloomling", "route": "main", "count": 4, "interval": 4 }] }]
+    },
+    {
+      "delay": 22,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "skitter", "route": "main", "count": 3, "interval": 2.5 },
+            { "delay": 9, "enemy": "gloomling", "route": "main", "count": 3, "interval": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "delay": 24,
+      "fragments": [
+        {
+          "actions": [
+            { "enemy": "gloomling", "route": "main", "count": 5, "interval": 2.5 },
+            { "delay": 4, "enemy": "skitter", "route": "main", "count": 4, "interval": 2 }
+          ]
+        }
+      ]
+    }
+  ],
+  "start_cost": 14,
+  "max_cost": 99,
+  "cost_regen": 1.2,
+  "life_points": 3,
+  "suggested_squad": ["knight", "bowman", "medic"]
+}
